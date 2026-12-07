@@ -16,7 +16,7 @@ module.exports = {
         facebook: "https://www.facebook.com/nbcj2020/",
         youtube: "https://www.youtube.com/@NewBeginningsinChrist3448",
     },
-    giving: "#REPLACE-WITH-FELLOWSHIPONE-GIVING-LINK",
+    giving: "https://cash.app/$NBCJ2020",
     domain: "https://www.nbchrist.com",
     isProduction: process.env.ELEVENTY_ENV === "PROD",
 };
