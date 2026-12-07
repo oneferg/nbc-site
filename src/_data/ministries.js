@@ -7,7 +7,7 @@ module.exports = [
 		name: "Wednesday Bible Study",
 		when: "Wednesdays at 6:00 PM",
 		photo: "study",
-		text: "An open, in-depth study of Scripture. Bring your Bible and your questions. [Pastor: adjust this description if you'd like.]",
+		text: "An open, in-depth study of Scripture. Bring your Bible and your questions.",
 	},
 	{
 		name: "Notary Service",
@@ -19,18 +19,6 @@ module.exports = [
 		name: "Mustard Seed Ministry",
 		when: "Under the direction of Prophetess Wanda Murphy",
 		photo: "gallery/g7",
-		text: "[Pastor: describe the Mustard Seed Ministry, who it is for, and how to get involved.]",
-	},
-	{
-		name: "[Ministry Name]",
-		when: "[Day and time]",
-		photo: "worship",
-		text: "[Pastor: describe this ministry, who it's for, and how to get involved.]",
-	},
-	{
-		name: "[Community Service / Outreach]",
-		when: "[Day and time]",
-		photo: "welcome",
-		text: "[Pastor: describe how the church serves the Laurens community.]",
+		text: "Faith as small as a mustard seed can move mountains. This ministry is about growing that faith together. Talk to Prophetess Murphy after service or call (864) 201-8798 to get involved.",
 	},
 ];
