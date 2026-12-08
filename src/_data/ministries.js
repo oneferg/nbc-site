@@ -5,7 +5,7 @@
 module.exports = [
 	{
 		name: "Wednesday Bible Study",
-		when: "Wednesdays at 6:00 PM",
+		when: "Wednesdays at 7:00 PM",
 		photo: "study",
 		text: "An open, in-depth study of Scripture. Bring your Bible and your questions.",
 	},

@@ -21,7 +21,7 @@ module.exports = [
         month: "Every",
         day: "Wed",
         title: "Wednesday Bible Study",
-        time: "6:00 PM",
+        time: "7:00 PM",
         place: "110 Hillcrest Dr",
         img: "study",
         text: "An open, in-depth study of Scripture. Everyone is welcome.",
